@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <radialGradient id="bg" cx="54" cy="36" r="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E2738"/><stop offset="1" stop-color="#0B0D12"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="32" x2="0" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.7" stop-color="#E6E9EE"/><stop offset="1" stop-color="#AEB5C0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="38" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#262B35"/><stop offset="1" stop-color="#07090D"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#bg)"/>
+  <g transform="rotate(-14 54 55)">
+  <!-- white clip body -->
+  <rect x="22" y="32" width="64" height="46" rx="23" fill="url(#body)"/>
+  <!-- black glossy top -->
+  <rect x="26" y="36" width="56" height="30" rx="15" fill="url(#screen)"/>
+  <path d="M33,39.5 L75,39.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/>
+  <!-- pleth bar -->
+  <path d="M36,45 L36,58" stroke="#3A2A33" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36,50 L36,58" stroke="#FF6384" stroke-width="3" stroke-linecap="round"/>
+  <!-- 96, seven-segment style -->
+  <path d="M50,51 L42.5,51 L42.5,45 L50,45 L50,57.5 L42.5,57.5" fill="none" stroke="#4DC4FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61,45 L53.5,45 L53.5,57.5 L61,57.5 L61,51 L53.5,51" fill="none" stroke="#4DC4FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- round button -->
+  <circle cx="72" cy="51" r="4.6" fill="none" stroke="#8A93A3" stroke-width="1.6"/>
+  </g>
+</svg>

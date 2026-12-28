@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The PF-10AW seen from above, tilted: white clip, black glossy screen with SpO2 "96", pleth bar and button.
+     Drawn on the 108 dp adaptive-icon grid, inside the 72 dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:rotation="-14" android:pivotX="54" android:pivotY="55">
+        <!-- white clip body -->
+        <path android:pathData="M45,32L63,32A23,23 0,0 1,63 78L45,78A23,23 0,0 1,45 32Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="32" android:endX="0" android:endY="78">
+                    <item android:offset="0" android:color="#FFFFFFFF" />
+                    <item android:offset="0.7" android:color="#FFE6E9EE" />
+                    <item android:offset="1" android:color="#FFAEB5C0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- black glossy screen panel -->
+        <path android:pathData="M41,36L67,36A15,15 0,0 1,67 66L41,66A15,15 0,0 1,41 36Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="0" android:startY="38" android:endX="0" android:endY="64"
+                    android:startColor="#262B35" android:endColor="#07090D" />
+            </aapt:attr>
+        </path>
+        <path android:pathData="M33,39.5L75,39.5" android:strokeColor="#2EFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" />
+        <!-- pleth bar -->
+        <path android:pathData="M36,45L36,58" android:strokeColor="#3A2A33" android:strokeWidth="3" android:strokeLineCap="round" />
+        <path android:pathData="M36,50L36,58" android:strokeColor="#FF6384" android:strokeWidth="3" android:strokeLineCap="round" />
+        <!-- "96" -->
+        <path android:pathData="M50,51L42.5,51L42.5,45L50,45L50,57.5L42.5,57.5" android:strokeColor="#4DC4FF"
+            android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M61,45L53.5,45L53.5,57.5L61,57.5L61,51L53.5,51" android:strokeColor="#4DC4FF"
+            android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <!-- button -->
+        <path android:pathData="M72,51m-4.6,0a4.6,4.6 0,1 1,9.2 0a4.6,4.6 0,1 1,-9.2 0"
+            android:strokeColor="#8A93A3" android:strokeWidth="1.6" />
+    </group>
+</vector>

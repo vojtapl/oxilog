@@ -1,0 +1,24 @@
+# Gradle / Android build output
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+*.apk
+*.aab
+*.idsig
+
+# signing keys never belong in the repository
+*.jks
+*.keystore
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Nix
+result
+result-*
+
+.DS_Store
