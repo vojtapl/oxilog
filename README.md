@@ -16,6 +16,11 @@ no "save" step that can fail: **every reading is written to disk the moment it a
 
 > OxiLog is not affiliated with Viatom, the oximeter's maker.
 
+## Download
+
+Get `oxilog-1.0.apk` from the [latest release](https://github.com/vojtapl/oxilog/releases/latest) and
+open it on your phone. Android asks you to allow installing apps from your browser or file manager.
+
 ## Requirements
 
 - Android 8.0 (API 26) or newer with Bluetooth LE. Developed on Android 16.
@@ -32,10 +37,12 @@ With the Gradle wrapper (needs JDK 17 or newer and the Android SDK, e.g. from An
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-With Nix, the flake provides the JDK, Gradle and the Android SDK:
+With Nix, the flake provides the JDK, Gradle and the Android SDK. `path:.` makes Nix read the
+folder directly; it can't open this repository through git, because the repository uses SHA-256
+hashes:
 
 ```sh
-nix develop --command gradle assembleDebug
+nix develop path:. --command gradle assembleDebug
 ```
 
 ## First run
